@@ -216,3 +216,7 @@ plot_regression(mtcars, wt, mpg)
 - Teaching regression interpretation
 - Turning `lm()` output into readable summaries
 - Quickly checking model results before writing them up
+
+## Data used
+
+The package uses the `mtcars` dataset for the examples.
