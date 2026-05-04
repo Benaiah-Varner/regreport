@@ -1,0 +1,6 @@
+^\.git$
+^\.github$
+^README\.Rmd$
+^.*\.zip$
+^.*\.tar\.gz$
+^tmp_.*\.R$
